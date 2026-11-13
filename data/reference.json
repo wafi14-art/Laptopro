@@ -1,0 +1,29 @@
+{
+  "weights": {
+    "c1_price": 3,
+    "c2_screen": 5,
+    "c3_processor": 4,
+    "c4_ram": 2,
+    "c5_ramType": 4,
+    "c6_storage": 3,
+    "c7_bluetooth": 5,
+    "c8_webcam": 5
+  },
+  "results": [
+    { "id": 10, "name": "MSI SUMMIT E14 EVO", "score": 27.85, "rank": 1 },
+    { "id": 2, "name": "Asus Vivobook Pro 14 K3400PH", "score": 26.7833, "journalScore": 26.78, "rank": 2 },
+    { "id": 6, "name": "HP(Hawlett Packard) 250 G8", "score": 26.7833, "journalScore": 26.78, "rank": 2 },
+    { "id": 9, "name": "Lenovo Ideapad Slim 3 14", "score": 26.5333, "journalScore": 26.53, "rank": 4 },
+    { "id": 7, "name": "HP(Hawlett Packard) Pavilion X360 DY0063TU", "score": 26.5333, "journalScore": 26.53, "rank": 4 },
+    { "id": 13, "name": "Lenovo ThinkPad E14 G2", "score": 26.3833, "journalScore": 26.38, "rank": 6 },
+    { "id": 4, "name": "Axio Slimbook 14", "score": 26.3667, "journalScore": 26.36, "rank": 7 },
+    { "id": 5, "name": "Dell Vostro 15 3510", "score": 26.3667, "journalScore": 26.36, "rank": 7 },
+    { "id": 8, "name": "Infinix Inbox X2", "score": 26.3667, "journalScore": 26.36, "rank": 7 },
+    { "id": 12, "name": "Toshiba Satelite Pro C40H", "score": 26.3667, "journalScore": 26.36, "rank": 7 },
+    { "id": 15, "name": "Asus A416JAO", "score": 26.3667, "journalScore": 26.36, "rank": 7 },
+    { "id": 1, "name": "Acer Aspire 5 Slim A514", "score": 26.1167, "journalScore": 26.11, "rank": 12 },
+    { "id": 14, "name": "Acer Aspire 3 Slim A314", "score": 25.3667, "journalScore": 25.36, "rank": 13 },
+    { "id": 3, "name": "Avita Essential 14", "score": 24.6167, "journalScore": 24.61, "rank": 14 },
+    { "id": 11, "name": "Zyrex NB SKY 360 Touch Screen", "score": 23.3667, "journalScore": 23.36, "rank": 15 }
+  ]
+}

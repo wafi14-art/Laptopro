@@ -111,7 +111,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
             <div className="lg:col-span-5 relative flex items-center justify-center">
               <div className="relative w-full max-w-md bg-white p-5 rounded-2xl border border-slate-200 shadow-md">
                 {/* Ranking Score Badge */}
-                <div className="absolute -top-3 -right-3 w-20 h-20 rounded-full bg-blue-600 text-white flex flex-col items-center justify-center text-center p-2 shadow-md border-2 border-white">
+                <div className="absolute -top-3 -right-3 z-10 w-20 h-20 rounded-full bg-blue-600 text-white flex flex-col items-center justify-center text-center p-2 shadow-md border-2 border-white">
                   <span className="text-[10px] font-bold uppercase leading-none">SKOR SAW</span>
                   <span className="text-base font-extrabold font-tabular leading-tight">27.85</span>
                   <span className="text-[9px] font-medium leading-none">PERINGKAT 1</span>
